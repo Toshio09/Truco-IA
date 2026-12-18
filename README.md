@@ -262,9 +262,9 @@ generativa no planejamento, código, recursos visuais, depuração e
 documentação. Os integrantes devem revisar, compreender e validar o
 software.
 
-- Integrantes: [preencher]
-- Disciplina: [preencher]
-- Instituição: [preencher]
+- Integrantes: Toshio Braga e Eric Teranisi
+- Disciplina: Aplicações de IA Generativa
+- Instituição: Universidade Federal de São Carlos - Sorocaba
 
 Biblioteca gráfica: [raylib](https://www.raylib.com/).
 A redistribuição das bibliotecas e dos runtimes deve respeitar suas
