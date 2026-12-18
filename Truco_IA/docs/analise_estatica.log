@@ -1,0 +1,11 @@
+gcc (Debian 14.2.0-19) 14.2.0
+=== src/baralho.c ===
+=== src/cartas.c ===
+=== src/historico.c ===
+=== src/inteligencia.c ===
+=== src/interface.c ===
+=== src/jogo.c ===
+=== src/main.c ===
+=== src/pilha.c ===
+=== src/regras.c ===
+9 unidades de traducao analisadas sem diagnosticos.

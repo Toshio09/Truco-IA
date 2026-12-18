@@ -1,0 +1,23 @@
+TRUCO IA - C11 + raylib
+======================
+
+Windows: execute jogar.bat (ou abra truco.exe na pasta desta distribuicao).
+A pasta assets/images precisa permanecer ao lado do executavel.
+Internet nao e necessaria para jogar.
+
+Controles: clique em JOGAR, selecione uma carta e confirme clicando
+novamente ou em JOGAR CARTA. Apostas: TRUCO/SEIS/NOVE/DOZE, ACEITAR,
+FUGIR e contraproposta quando habilitada. CONTINUAR avanca a mao.
+NOVA PARTIDA reinicia; SAIR ou feche a janela para encerrar.
+
+Se houver erro de DLL ausente, confira dependencias.txt (quando gerado).
+DLLs do Windows (por exemplo KERNEL32, USER32, GDI32, WINMM, OPENGL32)
+sao componentes do sistema e nao devem ser copiadas da pasta System32.
+Dependencias nao inclusas no Windows devem ser obtidas da MESMA
+distribuicao/arquitetura usada na compilacao: raylib e runtime MinGW,
+se o binario efetivamente depender deles. Verifique se a redistribuicao
+e permitida e inclua os avisos de copyright e licencas correspondentes.
+Inspecione tambem as dependencias das DLLs adicionadas. Nao baixe DLLs
+avulsas de sites desconhecidos. Teste em outro Windows compativel antes
+de enviar a pasta ao grupo. Nao considere esta distribuicao validada
+somente porque o arquivo truco.exe existe.

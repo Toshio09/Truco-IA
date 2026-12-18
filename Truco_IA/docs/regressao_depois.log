@@ -1,0 +1,134 @@
+gcc (Debian 14.2.0-19) 14.2.0
+
+=== test_cartas (nucleo independente) ===
+Iniciando testes de cartas...
+
+Teste 1 aprovado: quatro de paus criado.
+Teste 2 aprovado: tres de copas criado.
+Teste 3 aprovado: cartas iguais identificadas.
+Teste 4 aprovado: cartas diferentes identificadas.
+Teste 5 aprovado: nomes das cartas retornados.
+Teste 6 aprovado: valor invalido tratado.
+
+Todos os testes de cartas passaram!
+
+=== test_baralho (nucleo independente) ===
+Iniciando testes de baralho...
+
+Teste 1 aprovado: baralho possui 40 cartas.
+Teste 2 aprovado: todas as cartas sao validas.
+Teste 3 aprovado: nao existem cartas duplicadas.
+Teste 4 aprovado: embaralhamento preservou as cartas.
+Teste 5 aprovado: monte carregado com 40 cartas.
+Teste 6 aprovado: tres cartas distribuidas para cada jogador.
+Teste 7 aprovado: vira revelada e retirada do monte.
+Teste 8 aprovado: distribuicao insuficiente recusada.
+
+Todos os testes de baralho passaram!
+
+=== test_regras (nucleo independente) ===
+Iniciando testes de regras...
+
+Teste 1 aprovado: vira seis gera manilha sete.
+Teste 2 aprovado: tres vence dois.
+Teste 3 aprovado: hierarquia dos naipes correta.
+Teste 4 aprovado: manilha vence carta comum.
+Teste 5 aprovado: cartas de mesma forca empatam.
+Teste 6 aprovado: vencedor da rodada identificado.
+Teste 7 aprovado: equipe vencedora da mao identificada.
+Teste 8 aprovado: pontuacao normal correta.
+Teste 9 aprovado: progressao do truco correta.
+
+Todos os testes de regras passaram!
+
+=== test_pilha (nucleo independente) ===
+Teste 1 aprovado: pilha vazia.
+Teste 2 aprovado: insercao.
+Teste 3 aprovado: topo correto.
+Teste 4 aprovado: remocao na ordem correta.
+Teste 5 aprovado: remocao de pilha vazia.
+
+Todos os testes da pilha passaram!
+
+=== test_historico (nucleo independente) ===
+Iniciando testes de historico...
+
+Teste 1 aprovado: historico inicializado vazio.
+Teste 2 aprovado: carta registrada.
+Teste 3 aprovado: registro consultado corretamente.
+Teste 4 aprovado: varias cartas registradas.
+Teste 5 aprovado: consulta invalida recusada.
+Teste 6 aprovado: limite de registros atingido.
+Teste 7 aprovado: limite de 48 registros respeitado.
+Teste 8 aprovado: registros da mao atual removidos.
+
+=== test_jogo (nucleo independente) ===
+Iniciando testes do jogo...
+
+Teste 1 aprovado: inicializacao executada.
+Teste 2 aprovado: quatro jogadores identificados.
+Teste 3 aprovado: jogadores distribuidos nas equipes corretas.
+Teste 4 aprovado: cada jogador recebeu tres cartas.
+Teste 5 aprovado: jogador atual valido.
+Teste 6 aprovado: carta invalida recusada.
+Teste 7 aprovado: carta valida jogada.
+Teste 8 aprovado: estado da partida continua consistente.
+Teste 9 aprovado: pontuacao inicial correta.
+
+Todos os testes basicos do jogo passaram!
+
+=== test_nucleo (nucleo independente) ===
+OK cartas e manilhas: 40 combinacoes, 40 viras, 16000 comparacoes
+OK baralho: embaralhamento, 40 cartas unicas, pilha e falhas atomicas
+OK rodadas e maos: 27 sequencias controladas; empate triplo, ordem e placar
+OK apostas: aceitacoes, contrapropostas, recusas, vez e encerramento
+OK integracao: 100 partidas completas, sem raylib e sem IA
+TODOS OS TESTES DO NUCLEO PASSARAM.
+
+=== test_inteligencia (com IA) ===
+Iniciando testes de inteligencia artificial...
+
+Teste 1 aprovado: bot escolheu uma carta valida.
+Teste 2 aprovado: bot escolheu uma carta propria.
+Teste 3 aprovado: avaliacao da mao executada.
+Teste 4 aprovado: decisao de pedir truco valida.
+Teste 5 aprovado: resposta ao truco valida.
+Teste 6 aprovado: bot agressivo escolheu carta propria.
+Teste 7 aprovado: bot estrategico escolheu carta propria.
+
+Todos os testes de inteligencia passaram!
+
+=== test_ia_etapa4 (com IA) ===
+OK cartas: tres perfis, empate parcial, economia, urgencia e validacao.
+Exemplo mao moderada: avaliacao=54 de 100.
+Exemplo variacao: avaliacao=64, limite estrategico=62.
+Pedidos estrategicos com 100 sementes: 83.
+OK apostas: perfis, limites, permissao, recusas e derrota iminente.
+OK informacao imperfeita: cartas alheias e monte trocados, decisoes identicas.
+TODOS OS TESTES CONTROLADOS DA ETAPA 4 PASSARAM.
+
+=== simular_ia (com IA) ===
+Perfil,Maos,Maos_vencidas,Turnos_elegiveis,Pedidos,Contrapropostas,Aceites,Recusas,Cartas
+Humano simulado,2001,925,3135,0,0,624,0,3777
+Conservador,2001,941,2811,337,9,472,462,3503
+Estrategico,2001,1046,2739,779,4,121,121,3547
+Agressivo,2001,1090,2512,1168,94,317,167,3444
+Simulacao: 300 partidas, 2001 maos, 0 maos empatadas, 23960 passos.
+TODAS AS PARTIDAS SIMULADAS TERMINARAM.
+
+10 executaveis de teste aprovados.
+OK janela simulada, menu, cartas, privacidade, apostas, cliques e tempo.
+OK 30 partidas completas por eventos da interface, com reinicio.
+OK fallback sem imagens e ciclo real de main com janela simulada.
+TODOS OS TESTES HEADLESS DA INTERFACE PASSARAM.
+Partidas: 1000; vitorias A: 270; vitorias B: 730
+Maos A: 2548; maos B: 3742; empatadas: 2
+Pedidos: 7747; aumentos: 1136; aceites: 4221; recusas: 3526
+Cartas jogadas: 34994; transicoes: 64507; maximo por partida: 153
+OK conservacao das 40 cartas, estado, pontuacao, reinicios e terminacao.
+OK segundo clique na borda inferior confirma exatamente uma carta.
+OK limite da aposta: mensagem e botoes compativeis.
+OK feedback da rodada nao promete rodada seguinte indevidamente.
+OK 100 partidas na mesma janela simulada: 24 vitorias, 76 derrotas; 100 reinicios.
+
+Todos os 13 executaveis de teste passaram.

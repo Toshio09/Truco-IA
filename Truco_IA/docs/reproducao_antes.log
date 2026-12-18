@@ -1,0 +1,12 @@
+=== Caso 1 (Etapa 5) ===
+reprovacao_etapa5: tests/test_regressao_interface.c:41: testar_borda: Assertion `e==EVENTO_JOGAR_CARTA && carta_igual(c,esperada)' failed.
+/bin/bash: line 48:    30 Aborted                 ./build/reprovacao_etapa5 "$i"
+Codigo: 134
+=== Caso 2 (Etapa 5) ===
+reprovacao_etapa5: tests/test_regressao_interface.c:55: testar_limite: Assertion `!fake_texto("Aceite, fuja ou aumente.") && fake_texto("Aceite ou fuja.")' failed.
+/bin/bash: line 48:    31 Aborted                 ./build/reprovacao_etapa5 "$i"
+Codigo: 134
+=== Caso 3 (Etapa 5) ===
+reprovacao_etapa5: tests/test_regressao_interface.c:95: testar_resultado: Assertion `!fake_texto("Proxima rodada em instantes.") && fake_texto("Aguarde a continuacao da partida.")' failed.
+/bin/bash: line 48:    32 Aborted                 ./build/reprovacao_etapa5 "$i"
+Codigo: 134

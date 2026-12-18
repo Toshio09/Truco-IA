@@ -1,0 +1,38 @@
+
+=== test_nucleo (ASan/UBSan) ===
+OK cartas e manilhas: 40 combinacoes, 40 viras, 16000 comparacoes
+OK baralho: embaralhamento, 40 cartas unicas, pilha e falhas atomicas
+OK rodadas e maos: 27 sequencias controladas; empate triplo, ordem e placar
+OK apostas: aceitacoes, contrapropostas, recusas, vez e encerramento
+OK integracao: 100 partidas completas, sem raylib e sem IA
+TODOS OS TESTES DO NUCLEO PASSARAM.
+
+=== test_ia_etapa4 (ASan/UBSan) ===
+OK cartas: tres perfis, empate parcial, economia, urgencia e validacao.
+Exemplo mao moderada: avaliacao=54 de 100.
+Exemplo variacao: avaliacao=64, limite estrategico=62.
+Pedidos estrategicos com 100 sementes: 83.
+OK apostas: perfis, limites, permissao, recusas e derrota iminente.
+OK informacao imperfeita: cartas alheias e monte trocados, decisoes identicas.
+TODOS OS TESTES CONTROLADOS DA ETAPA 4 PASSARAM.
+
+=== test_estabilidade (ASan/UBSan) ===
+Partidas: 1000; vitorias A: 270; vitorias B: 730
+Maos A: 2548; maos B: 3742; empatadas: 2
+Pedidos: 7747; aumentos: 1136; aceites: 4221; recusas: 3526
+Cartas jogadas: 34994; transicoes: 64507; maximo por partida: 153
+OK conservacao das 40 cartas, estado, pontuacao, reinicios e terminacao.
+
+=== test_interface_fluxo (ASan/UBSan) ===
+OK janela simulada, menu, cartas, privacidade, apostas, cliques e tempo.
+OK 30 partidas completas por eventos da interface, com reinicio.
+OK fallback sem imagens e ciclo real de main com janela simulada.
+TODOS OS TESTES HEADLESS DA INTERFACE PASSARAM.
+
+=== test_regressao_interface (ASan/UBSan) ===
+OK segundo clique na borda inferior confirma exatamente uma carta.
+OK limite da aposta: mensagem e botoes compativeis.
+OK feedback da rodada nao promete rodada seguinte indevidamente.
+OK 100 partidas na mesma janela simulada: 24 vitorias, 76 derrotas; 100 reinicios.
+
+Cinco executaveis sanitizados passaram.

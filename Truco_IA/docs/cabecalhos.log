@@ -1,0 +1,9 @@
+include/baralho.h: OK
+include/cartas.h: OK
+include/historico.h: OK
+include/inteligencia.h: OK
+include/interface.h: OK
+include/jogo.h: OK
+include/pilha.h: OK
+include/regras.h: OK
+include/tipos.h: OK
